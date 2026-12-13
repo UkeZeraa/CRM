@@ -19,3 +19,6 @@ Cores, fontes e raios ficam em **`css/brand.css`**. Os valores atuais são provi
 python3 -m http.server 8080
 ```
 Depois acesse http://localhost:8080.
+
+## Upwork
+A pasta [`upwork/`](upwork/) tem o perfil do Upwork reformulado (`PERFIL.md`), a estratégia de propostas (`ESTRATEGIA.md`) e um script que busca vagas pela API oficial do Upwork e dá uma nota a cada uma com base no currículo (`busca-vagas.mjs`). Veja `upwork/README.md`.
